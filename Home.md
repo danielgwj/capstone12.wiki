@@ -1,8 +1,8 @@
-# **Welcome to the Team 12's wiki!**
-# Better graphics for a robotics grasping GUI
+# **Team 12: Better graphics for a robotics grasping GUI**
 
-## [Fall 2016](https://github.com/danielgwj/capstone12/wiki/Fall-2016)
+## Updates
+### [Fall 2016](https://github.com/danielgwj/capstone12/wiki/Fall-2016)
 
-## **Winter 2017**
+### **Winter 2017**
 
-## **Spring 2017**
+### **Spring 2017**
