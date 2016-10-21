@@ -4,7 +4,7 @@
 ## **Fall 2016**
 ### Week 3
 
-### Week 4
+### [Week 4](https://github.com/danielgwj/capstone12/wiki/Week-4)
 
 ### Week 5
 
