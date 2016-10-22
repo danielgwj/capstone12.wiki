@@ -10,7 +10,7 @@
 ## Progress made this week:
 * Revised problem statement based on the feedback Kevin gave us. Changes were made to the abstract and problem sections.
     * Abstract - Gave context to the overall project (not just our section).
-* Problem Section - Added high level context to the problem. I.E. what the simulation was used for.
+    * Problem Section - Added high level context to the problem. I.E. what the simulation was used for.
 
 ## Problems Encountered:
 * None  
