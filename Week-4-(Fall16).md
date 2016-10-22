@@ -1,5 +1,13 @@
 # Justin Bibler:
+## Plans for Next Week:
+* 10/24 Participate in the simulation study.
+* Get signature, and have our problem statement signed.
+* Review IEEE standard.
+* Write requirements document.
+* Develop team name.
 
+## Progress made this week:
+* Revised problem statement, based on feedback.
 
 # Matt Huang:
 ## Plans for next week:
