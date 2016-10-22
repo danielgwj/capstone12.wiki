@@ -2,7 +2,18 @@
 
 
 # Matt Huang:
+## Plans for next week:
+* Participate in the robotic grasping simulation study on Wednesday, Oct 26th
+* Get revised problem statement signed by Cindy (our client).
+* Write requirements document by Friday, Oct 27th.
 
+## Progress made this week:
+* Revised problem statement based on the feedback Kevin gave us. Changes were made to the abstract and problem sections.
+** Abstract - Gave context to the overall project (not just our section).
+** Problem Section - Added high level context to the problem. I.E. what the simulation was used for.
+
+## Problems Encountered:
+* None  
 
 # Daniel Goh:
 ## Plans for coming week:
