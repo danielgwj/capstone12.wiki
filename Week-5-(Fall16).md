@@ -6,6 +6,9 @@
 * Created rough draft of requirements document.
 * Revised problem statement.
 
+## Problems encountered this week:
+Our requirements document feels very underwhelming since our project is relatively small.
+
 # Matt Huang:
 ## Plans for next week:
 * Revise requirement document - expand pretty much every section. Get it signed by Cindy. 
