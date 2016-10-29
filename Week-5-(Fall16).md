@@ -29,4 +29,4 @@
 * Oct. 28 - Dropped off requirements document (rough draft) to KEC 2098
 
 ## Problems encountered this week:
-There were no problems encountered this week.
+As our project scope is relatively small in scale, it was difficult to flesh out our requirements document based on the IEEE 830-1998 format.
