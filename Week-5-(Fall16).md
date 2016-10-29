@@ -1,9 +1,10 @@
 # Justin Bibler:
 ## Plans for Next Week:
-
+* Put a lot more into the requirements document.
 
 ## Progress made this week:
-
+* Created rough draft of requirements document.
+* Revised problem statement.
 
 # Matt Huang:
 ## Plans for next week:
