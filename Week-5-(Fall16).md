@@ -7,11 +7,17 @@
 
 # Matt Huang:
 ## Plans for next week:
-
+* Revise requirement document - expand pretty much every section. Get it signed by Cindy. 
+* Participate in the robot grasping simulation on Nov. 2nd
 
 ## Progress made this week:
+* Created rough draft of requirements document.
+* Decided on team name (Shady Robots).
+* Completed problem statement (signed and turned in).
 
 ## Problems Encountered:
+* Struggled in starting requirements document. Didn't have enough time to properly expand most sections of it.
+* Dilruba got sick so Daniel and I weren't able to participate in the study this week.
 
 # Daniel Goh:
 ## Plans for coming week:
