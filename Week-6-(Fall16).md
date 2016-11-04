@@ -35,4 +35,4 @@
 * Nov. 4 - Revised Requirements Document per Nels' feedback during weekly meeting
 
 ## Problems encountered this week:
-(Personal Opinion) Our main problem was to come up with a lengthy documentation for a project that is small in scope.
+(Personal Opinion) Our main problem was to come up with a lengthy requirements document for a project that is small in scope. However, thanks to Nels and Kirsten's guidance, this issue can be solved through a revision of the requirements document.
