@@ -15,11 +15,19 @@ It was difficult to create the requirements document. We thought we didn't have 
 
 # Matt Huang:
 ## Plans for next week:
+* Add additional details to requirements doc. I.E. Gooch shading, step by step for shading, longer introduction, etc.
+* Tech review
+* Add additional performance metrics to problem statement.
 
 ## Progress made this week:
+* Reviewed and revised most of the problem statement.
+    * rewrote abstract and problem summary to only include information relevant to our project.
+* Finished signed version of requirements doc.
+* Participated in robot grasping study.
 
 ## Problems Encountered:
-
+* Was difficult to find quantitative performance metrics for graphics.
+* Was difficult to expand requirements document. Later we got advice from the TA about this.
 
 # Daniel Goh:
 ## Plans for coming week:
