@@ -30,8 +30,13 @@
 # Daniel Goh:
 ## Plans for coming week:
 *All dates listed in this section are action deadlines
+* Nov. 14 - Turn in Tech Review Document
+* Nov. 15 - Revise Requirements Document
+* Nov. 15 - Start to draft Preliminary Design Document
 
 ## Progress since last week:
 * Nov. 8 - Revised Problem Statement with team
+* Nov. 9 - Revised Requirements Document based on Nels feedback (Issue Tracker)
+* Nov. 10 - Visited Nels' office hour to get input on Gantt Chart and Tech Review
 
 ## Problems encountered this week:
