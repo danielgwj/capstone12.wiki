@@ -1,9 +1,11 @@
 # Justin Bibler:
 ## Plans for Next Week:
-
+* Finish Tech Review this weekend.
+* Continue improving requirements document.
 
 ## Progress made this week:
-
+* Improved requirements document.
+* Finished revisions on Problem Statement.
 
 ## Problems encountered this week:
 
