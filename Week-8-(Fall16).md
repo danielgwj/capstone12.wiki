@@ -10,13 +10,23 @@
 
 # Matt Huang:
 ## Plans for next week:
-
+* Work on Design Document which is the "how" document.
+* Work on Progress Report.
+* If we have time, edit requirements document.
+    * Need to add online interviews to requirements.
+    * Need to add additional stretch goals.
+    * Need to add details on Gooch shading.
 
 ## Progress made this week:
-
-
+* Finished technology review.
+    * Wrote my part on non photorealistic shaders, silhouettes, and runtime analysis
+    * Met with Daniel to put tech. review together. Ran into organization problems; details included in problems encountered section.
+    * Wrote introduction and conclusion for tech. review.
 
 ## Problems Encountered:
+* Problems putting with tech. review.
+    * Due to communication errors, we all wrote our sections of the tech review differently (in terms of organization).
+    * Some topics weren't quite correct. I.E. we weren't supposed to write about the render loop.
 
 
 
