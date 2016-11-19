@@ -1,12 +1,16 @@
 # Justin Bibler:
 ## Plans for Next Week:
-
+* Begin work on design document.
+* Continue to review over OpenRave source code.
+* Begin working on progress document.
 
 ## Progress made this week:
-
+* Finished Tech review document.
+* Reviewed OpenRave source code.
+* Met wit Nels to check up on progress, and receive advice.
 
 ## Problems encountered this week:
-
+* Understanding the source code for OpenRave has been a struggle, as there is little documentation.
 
 # Matt Huang:
 ## Plans for next week:
