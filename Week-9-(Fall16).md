@@ -1,9 +1,12 @@
 # Justin Bibler:
 ## Plans for Next Week:
+* Work on Design and Progress report.
 
 ## Progress made this week:
+* None, due to family vacation.
 
 ## Problems encountered this week:
+* None
 
 # Matt Huang:
 ## Plans for next week:
