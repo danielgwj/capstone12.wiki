@@ -10,11 +10,13 @@
 
 # Matt Huang:
 ## Plans for next week:
+* Work on Design Document.
 
 ## Progress made this week:
+* None due to Thanksgiving.
 
 ## Problems Encountered:
-
+* None.
 
 # Daniel Goh:
 ## Plans for coming week:
