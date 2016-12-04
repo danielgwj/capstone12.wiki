@@ -1,12 +1,13 @@
 # Justin Bibler:
 ## Plans for Next Week:
-
+* Write my part of the progress report.
+* Record my part of the progress report presentation.
+* Edit everyone's part of the progress presentation and turn it in.
 
 ## Progress made this week:
-
+* Finished design document.
 
 ## Problems encountered this week:
-
 
 # Matt Huang:
 ## Plans for next week:
