@@ -11,13 +11,15 @@
 
 # Matt Huang:
 ## Plans for next week:
-
+* Finish progress report document.
+* Finish progress report presentation.
 
 ## Progress made this week:
-
+* Finished and turned in signed copy of design document.
+* Started progress report.
 
 ## Problems Encountered:
-
+* Not all team members were present to sign the design document.
 
 # Daniel Goh:
 ## Plans for coming week:
