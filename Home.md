@@ -3,6 +3,6 @@
 ## Updates
 ### [Fall 2016](https://github.com/danielgwj/capstone12/wiki/Fall-2016)
 
-### **Winter 2017**
+### [Winter 2017](https://github.com/danielgwj/capstone12/wiki/Winter-2017)
 
 ### **Spring 2017**
