@@ -17,10 +17,10 @@
 
 # Daniel Goh:
 ## Plans for coming week:
-
+* Jan. 17 - Work on code with team
 
 ## Progress since last week:
-
+* Jan. 12 - Communicated with team and did online lectures on graphics.
 
 ## Problems encountered this week:
-
+* None
