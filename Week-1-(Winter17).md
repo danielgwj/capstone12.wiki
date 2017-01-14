@@ -7,7 +7,7 @@
 
 # Matt Huang:
 ## Plans for next week:
-* Work on project with team on Tuesday (1/17) @ 1pm
+* Work on project with team on Tuesday (1/17) @ 1:30pm
 
 ## Progress made this week:
 * Set up meeting time for team next week.
