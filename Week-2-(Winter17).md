@@ -20,7 +20,7 @@
 
 ## Progress since last week:
 * Jan. 17 - Worked with team to test installation of OpenRave, 1:30pm - 5pm.
-* Jan. 18 - Researched on openRave installation method, 7-10pm (OpenRave is succesfully installed).
+* Jan. 18 - Researched on OpenRave installation method, 7-10pm (OpenRave successfully installed and working).
 * Jan. 19 - Worked with team to further test installation, 1:30pm - 2:30pm.
 
 ## Problems encountered this week:
