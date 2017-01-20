@@ -19,10 +19,9 @@
 * Jan. 26 - Work on code with team.
 
 ## Progress since last week:
-* Jan. 17 - Worked with team to test installation if OpenRave, 1:30pm - 5pm
-* Jan. 18 - Researched on openRave installation method, 7-10pm
-          - OpenRave is succesfully installed.
-* Jan. 19 - Worked with team to further test installation, 1:30pm - 2:30pm
+* Jan. 17 - Worked with team to test installation of OpenRave, 1:30pm - 5pm.
+* Jan. 18 - Researched on openRave installation method, 7-10pm (OpenRave is succesfully installed).
+* Jan. 19 - Worked with team to further test installation, 1:30pm - 2:30pm.
 
 ## Problems encountered this week:
 * Jan. 18 - The installation script provided was not up to date, there are certain files that cannot be found (will be asking Julio on this). Higher versions of collada-dom are used for the installation.
