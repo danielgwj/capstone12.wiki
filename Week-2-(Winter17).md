@@ -1,0 +1,29 @@
+# Justin Bibler:
+## Plans for Next Week:
+
+
+## Progress made this week:
+
+
+# Matt Huang:
+## Plans for next week:
+
+## Progress made this week:
+
+## Problems Encountered:
+
+# Daniel Goh:
+## Plans for coming week:
+* Meet up with Julio during the week for advice.
+* Jan. 24 - Work on code with team.
+* Jan. 26 - Work on code with team.
+
+## Progress since last week:
+* Jan. 17 - Worked with team to test installation if OpenRave, 1:30pm - 5pm
+* Jan. 18 - Researched on openRave installation method, 7-10pm
+          - OpenRave is succesfully installed.
+* Jan. 19 - Worked with team to further test installation, 1:30pm - 2:30pm
+
+## Problems encountered this week:
+* Jan. 18 - The installation script provided was not up to date, there are certain files that cannot be found (will be asking Julio on this). Higher versions of collada-dom are used for the installation.
+* Jan. 19 - The implemented qtcoinrave plugin can not be properly implemented as described in Julio's readme (will be asking Julio on this).
