@@ -1,9 +1,9 @@
 # Justin Bibler:
 ## Plans for Next Week:
-
+* Code with group
 
 ## Progress made this week:
-
+* Worked on openrave installation with group
 
 # Matt Huang:
 ## Plans for next week:
