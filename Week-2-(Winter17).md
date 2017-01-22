@@ -7,10 +7,15 @@
 
 # Matt Huang:
 ## Plans for next week:
+* Get modified Coin3D plugin working.
+* Code with group if plugin works.
 
 ## Progress made this week:
+* Got proper openrave installation script from Julio and installed it.
+* Successfully ran example hanoi simulation.
 
 ## Problems Encountered:
+* The OpenRave environment they have running needs a specific version of Ubuntu (14.04) which we didn't have. This caused a lot of difficulty in the initial installation.
 
 # Daniel Goh:
 ## Plans for coming week:
