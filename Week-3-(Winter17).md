@@ -30,8 +30,10 @@
 
 ## Progress since last week:
 * Jan. 22 - Communicated with Julio regarding his previous shaders work with OpenRAVE
-* Jan. 24 - Worked with team to test installation of OpenRAVE
-* Jan. 24 - Researched on OpenRave installation method (OpenRave successfully installed using source code, guide uploaded to repo).
+* Jan. 24 - Worked with team to test installation of OpenRAVE and researched on OpenRave installation method (checked all the required dependencies to get OpenRAVE running on Ubuntu 14.04).
+* Jan. 25 - Worked with team to get previously implemented shaders to work with OpenRAVE.
+* Jan. 26 - Finally got previously implemented warm cool shaders into OpenRAVE (installation guide uploaded to repo).
 
 ## Problems encountered this week:
-* Jan. 24 - Previously implemented qtcoinrave plugin can not be properly implemented as described in Julio's readme. The packaged version of OpenRAVE would not be able to utilized the qtcoinrave plugin, thus we opted to compile and install OpenRAVE from source. (https://github.com/rdiankov/openrave)
+* Previously implemented qtcoinrave plugin can not be properly implemented as described in Julio's readme. The packaged version of OpenRAVE would not be able to utilized the qtcoinrave plugin, thus we opted to compile and install OpenRAVE from source. (https://github.com/rdiankov/openrave)
+* We found a hardcoded paths in the compilation code in which the qtcoin viewer uses to access the shader files.
