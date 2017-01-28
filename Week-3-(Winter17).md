@@ -7,11 +7,22 @@
 
 # Matt Huang:
 ## Plans for next week:
+* Implement silhouettes.
 
 ## Progress made this week:
+* Finally got modified version of openrave with warm cool shaders installed.
+    * Solution was installing a fresh version of OpenRave into the /home/mcqueen folder. Additionally, we had to disable FCL to get OpenRave to compile.
+* Installation guide found in repo.
 
 ## Problems Encountered:
-
+* Had to go through many different version of OpenRave to finally find a working one.
+    * Versions used: 
+        * OpenRave Repo found on robotics computer - didn't work due to openrave module error.
+        * Install script given to us by julio - didn't work because it lacked the qtcoin folder.
+        * Latest stable branch from openrave github repo - didn't work because FCL couldn't compile.
+        * Special branch off latest stable - didn't work because environment loading didn't work.
+* Ran into many fixed directory paths in the qtcoin folder.
+   
 
 # Daniel Goh:
 ## Plans for coming week:
