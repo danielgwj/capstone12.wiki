@@ -1,9 +1,10 @@
 # Justin Bibler:
 ## Plans for Next Week:
-
+* Implement shadows.
 
 ## Progress made this week:
-
+* Figured out how to implement shaders into openrave.
+* Got openrave running with warm cool shaders.
 
 # Matt Huang:
 ## Plans for next week:
