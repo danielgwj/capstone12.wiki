@@ -7,13 +7,15 @@
 
 # Matt Huang:
 ## Plans for next week:
-
+* Attempt to find main loop or find a way to do shadows/silhouettes using purely shaders.
 
 ## Progress made this week:
-
+* Fixed mcqueen file path issue.
+* Uploaded working OpenRave VM image.
+* Began working on attempting to implement shadows/silhouettes.
 
 ## Problems Encountered:
-
+* Our silhouette and shadow implementations require us to know where the main loop (which we currently don't).
 
 # Daniel Goh:
 ## Plans for coming week:
