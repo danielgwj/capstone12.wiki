@@ -1,9 +1,12 @@
 # Justin Bibler:
 ## Plans for Next Week:
-
+* Continue working on shadow shader.
 
 ## Progress made this week:
+* Began work on shadows shader.
 
+## Problems encountered this week:
+* It seems that pure shaders alone won't be enough to implement the shadows. Another way of accessing the render loop will have to be looked for.
 
 # Matt Huang:
 ## Plans for next week:
