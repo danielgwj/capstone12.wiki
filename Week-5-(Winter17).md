@@ -1,12 +1,14 @@
 # Justin Bibler:
 ## Plans for Next Week:
-
+* Work on updating documents
+* Work on creating demo video.
+* Continue the shadow implementation.
 
 ## Progress made this week:
-
+* Found a method to implement shadows using qt built ins.
 
 ## Problems encountered this week:
-
+* Originally it was believed we would be able to find an openGL render loop to implement our changes into the system. However, we have figured out that attempting to access explicit openGL calls would be a waste of time, and that all rendering has to be done through the qt module.
 
 # Matt Huang:
 ## Plans for next week:
