@@ -10,13 +10,18 @@
 
 # Matt Huang:
 ## Plans for next week:
-
+* Try to find a way to implement shadows and silhouettes.
+* Update design doc.
+* Update progress report/make progress report video.
 
 ## Progress made this week:
-
+* Created silhouette shader, but have not properly implemented it yet.
+* Updated coin3D.
+* Thoroughly went through qtcoinviewer.cpp
 
 ## Problems Encountered:
-
+* We spent a lot of time trying to find the original main loop so that we could do double buffering. Ultimately we decided that this was a fruitless effort. For now, we'll have to use the provided qt submodules to implement silhouettes & shadows.
+* Although shadow shaders have a specific submodule to implement them, silhouettes don't. 
 
 # Daniel Goh:
 ## Plans for coming week:
