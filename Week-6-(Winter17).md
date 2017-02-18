@@ -34,9 +34,18 @@
 
 # Daniel Goh:
 ## Plans for coming week:
-
+* Work on combining shadows and shaders with team.
+* Work on silhouette with team.
 
 ## Progress since last week:
-
+* Updated design document and technology review with Qualtrics.
+* Compiled documents and revisions and uploaded on OneNote.
+* Created digital poster draft and posted on OneNote.
+* Maintained all OneNote related items.
+* Created the midterm progress report document.
+* Created presentation slide for the midterm progress report.
+* Recorded the midterm progress report presentation with team.
+* Put together the midterm progress report video.
 
 ## Problems encountered this week:
+* Preparing the documents and editing the video was the most time consuming task for my week. Other than that, no problems were encountered.
