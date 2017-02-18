@@ -1,11 +1,16 @@
 # Justin Bibler:
 ## Plans for Next Week:
+* Remove the default shadow shaders and replace them with my own implementation.
+* Work on combining the warm cool shaders into the shadow shaders.
+* Improve the shadow shaders by stopping them from casting shadows onto other shadows.
 
 ## Progress made this week:
-
+* Implemented shadows by using a a default class, shadow group class, within coin3d's extended library that we didn't have originally in our source.
+* Made adjustments to the design document to reflect the usage of the shadow group class to create shadows in the simulation. These shadows are created by using shadow maps, and not by using my originally planned usage of shadow volumes. 
 
 ## Problems encountered this week:
-
+* My implementation of the shadows blocks out the usage of other shaders. This is because the shadow group class uses it's own created vertex and fragment shader. We will most likely have to override and rewrite the shaders that the shadow group class is using.
+* The current implementation of shadows is casting shadows through objects, creating an overlapped shadow effect.
 
 # Matt Huang:
 ## Plans for next week:
