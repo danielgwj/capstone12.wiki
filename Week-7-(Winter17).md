@@ -1,10 +1,13 @@
 # Justin Bibler:
 ## Plans for Next Week:
+* Implement shadows
 
 ## Progress made this week:
+* Found a process to do multi-pass rendering in openrave.
+* Implemented silhouettes with warm cool shading.
 
 ## Problems encountered this week:
-
+* It was a major struggle to figure out why are silhouettes didn't work. If we implemented our own object it would work. However, all other models wouldn't be drawn properly with the silhouettes. We found out that the problem was that item.cpp was overriding our style implementation.
 
 # Matt Huang:
 ## Plans for next week:
