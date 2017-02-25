@@ -8,11 +8,15 @@
 
 # Matt Huang:
 ## Plans for next week:
+* Implement Shadows
 
 ## Progress made this week:
+* Finally found how to do multi-rendering within qtcoinviewer.
+    * This is done by creating a SoSeparator instance for every render pass and then adding it to the root.
+* Implemented working silhouettes on top of warmcool shading. Required use of the SoShapeHints library and editing of item.cpp.
 
 ## Problems Encountered:
-
+* We had a lot of trouble identifying why silhouettes would work with Open Inventor objects but not the hanoi scene. Turns out that the item.cpp folder was overwriting our cull functions. Disabling that resulted in success.
 
 # Daniel Goh:
 ## Plans for coming week:
