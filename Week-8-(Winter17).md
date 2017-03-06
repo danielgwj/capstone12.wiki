@@ -10,11 +10,13 @@
 
 # Matt Huang:
 ## Plans for next week:
-
+* Continue to try to implement shadows
 
 ## Progress made this week:
+* Researched different ways to implement shadows on top of warm/cool shaders. Found an issue regarding reassigning the gl_fragcolor
 
 ## Problems Encountered:
+* We can't use both the warm/cool shaders and the shadows at the same time due to them overwriting each other's colors.
 
 # Daniel Goh:
 ## Plans for coming week:
