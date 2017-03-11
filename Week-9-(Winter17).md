@@ -21,8 +21,8 @@
 * Report to client on progress if needed
 
 ## Progress made this week:
-* Presented and reviewed project in Human Research Protection Program, Institutional Review Board office
-* Completed Collaborative Institutional Training Initiative (CITI) module for research
+* Presented and reviewed project in the Research office to determine the IRB process required for our team's online survey (Online survey will be used to determine our team's performance)
+* Completed Collaborative Institutional Training Initiative (CITI) module for research and compiled documentations required for IRB exempt review (Category 2)
 * Checked in with client to discuss about survey data use
 * Reviewed and submitted oversight determination form to the Human Research Protection Program, Institutional Review Board office
 
