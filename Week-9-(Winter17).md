@@ -10,10 +10,13 @@
 
 # Matt Huang:
 ## Plans for next week:
+* Continue to work on shadows.
 
 ## Progress made this week:
+* Continued working on shadows. Haven't found a solution yet.
 
 ## Problems Encountered:
+* Other classes got in the way of our usual work time. 
 
 # Daniel Goh:
 ## Plans for coming week:
