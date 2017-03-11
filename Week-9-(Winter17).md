@@ -17,7 +17,15 @@
 
 # Daniel Goh:
 ## Plans for coming week:
+* Meet up with team to work on shadow implementation
+* Report to client on progress if needed
 
 ## Progress made this week:
+* Presented and reviewed project in Human Research Protection Program, Institutional Review Board office
+* Completed Collaborative Institutional Training Initiative (CITI) module for research
+* Checked in with client to discuss about survey data use
+* Reviewed and submitted oversight determination form to the Human Research Protection Program, Institutional Review Board office
 
 ## Problems encountered this week:
+* As the term is approaching it's end, the time spent on the project has slightly decreased due to assignments/finals/projects for other classes.
+* The sudden notice of assignments has thrown my mental schedule for our project out the window.
