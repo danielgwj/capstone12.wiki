@@ -1,12 +1,12 @@
  Justin Bibler:
 ## Plans for Next Week:
-
+* Write all the things that need to be written
 
 ## Progress made this week:
-
+* Implemented everything to work together
 
 ## Problems encountered this week:
-
+* The shadows are too light.
 
 # Matt Huang:
 ## Plans for next week:
