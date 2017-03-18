@@ -10,13 +10,14 @@
 
 # Matt Huang:
 ## Plans for next week:
-
+* Write progress report by Friday.
+* Record progress report video by Friday.
 
 ## Progress made this week:
-
+* Shadows are now implemented on top of the warm cool shaders and silhouettes. This was done by in-lining the warm cool shader code into the SoShadowGroup library.
 
 ## Problems Encountered:
-
+* We found no other alternative for adding shadows other than directly modifying the SoShadowGroup.cpp file. So, even though it's very much a hack job at this point, at least it works.
 
 # Daniel Goh:
 ## Plans for coming week:
