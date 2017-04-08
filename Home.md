@@ -5,4 +5,4 @@
 
 ### [Winter 2017](https://github.com/danielgwj/capstone12/wiki/Winter-2017)
 
-### **Spring 2017**
+### [Spring 2017](https://github.com/danielgwj/capstone12/wiki/Spring-2017)
