@@ -7,12 +7,13 @@
 
 # Matt Huang:
 ## Plans for next week:
-
+* Work on improving shadows.
 
 ## Progress made this week:
-
+* Discussed weekly meeting times moving forward.
 
 ## Problems Encountered:
+* None
 
 # Daniel Goh:
 ## Plans for coming week:
