@@ -1,9 +1,9 @@
 # Justin Bibler:
 ## Plans for Next Week:
-
+* Work on fixing shadows.
 
 ## Progress made this week:
-
+* None
 
 # Matt Huang:
 ## Plans for next week:
