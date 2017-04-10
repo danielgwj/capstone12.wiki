@@ -3,6 +3,9 @@
 * Work on fixing shadows.
 
 ## Progress made this week:
+* Planned meetings this week.
+
+## Progress made this week:
 * None
 
 # Matt Huang:
