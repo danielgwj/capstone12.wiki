@@ -23,10 +23,17 @@
 
 # Daniel Goh:
 ## Plans for coming week:
-
+* Get input from Cindy regarding our team's work.
+* Make changes to the project per Cindy's feedback.
+* Finalize survey and run survey.
 
 ## Progress since last week:
-
+* Team was able to improve shadows.
+* Worked on poster draft with team.
+* Took videos demos of barebone OpenRAVE, and initial warm-cool OpenRAVE (Julio's implementation). This will be used to take visuals for survey and poster.
+* Tested installation guide and tried to implement our team's changes on a fresh new Linux installation.
 
 ## Problems encountered this week:
-
+* Visited Cindy a couple of times, but we were not able to get the chance to update her. Instead, an email about our progress was sent to her.
+* Coming up with a tagline for the poster is hard.
+* In the fresh installation, silhouette and shadows were implemented successfully, except for the warm-cool shading. This problem will be further discussed with the team next week.
