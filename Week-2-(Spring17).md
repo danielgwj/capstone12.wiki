@@ -1,12 +1,15 @@
 # Justin Bibler:
 ## Plans for Next Week:
-
-
-## Progress made this week:
-
+* Discuss progress with Cindy.
+* With on tests.
 
 ## Progress made this week:
+*Fixed shadows.
+* Adjusted sillhouttes.
 
+## Difficulties this week:
+* Failed to meet Cindy.
+* Finding a way to test has turned out to be difficult.
 
 # Matt Huang:
 ## Plans for next week:
