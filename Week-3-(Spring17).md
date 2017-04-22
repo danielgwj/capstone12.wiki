@@ -1,12 +1,17 @@
 # Justin Bibler:
 ## Plans for Next Week:
-
+* Finish new sillhouttes.
+* Finish warm cool shading changes.
+* Darken shadows.
 
 ## Progress made this week:
-
+* Met with Cindy for input, and suggestion for what to improve.
+* Found a new proccess to create sillhouttes.
+* Worked on method to shade based off of object color.
 
 ## Difficulties this week:
-
+* The sillhouttes method needs bigger lines.
+* The fragment shader for warm cool is giving buggy output.
 
 # Matt Huang:
 ## Plans for next week:
