@@ -10,13 +10,18 @@
 
 # Matt Huang:
 ## Plans for next week:
-
+* Finish implementing color changes and silhouette change.
+* Make shadows darker if possible.
+* Meet with Cindy to assess changes.
+* Finish poster.
 
 ## Progress made this week:
-
+* Met with Cindy; she suggested that we alter the colors and the silhouettes.
+* Altered warm cool color computation so that object colors blend with better colors.
+* Altered silhouettes to draw using lines for more consistent silhouette width.
 
 ## Problems Encountered:
-
+* Cindy requested additional tweaks so we have a short window to implement them.
 
 # Daniel Goh:
 ## Plans for coming week:
