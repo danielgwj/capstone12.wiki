@@ -35,7 +35,17 @@
 
 # Daniel Goh:
 ## Plans for coming week:
+* Revise documentation and code for code freeze.
+* Do WIRED review.
 
 ## Progress since last week:
+* Team was able to complete the implementation.
+* Demo the team's implementation, Cindy approved of work.
+* Reviewed Poster and Survey with Cindy, received feedback on improvements that can be done.
+* Participated in Kirsten's extra credit opportunity.
+* Revised survey and ran the survey.
+* Compiled and analyze data for poster use.
+* Revised Poster per Kirsten's extra credit session, Cindy's feedback, and research based on the flow of poster reading.
 
 ## Problems encountered this week:
+* Ubuntu 14.04 on VMWare Workstation 12 Player (what we've been working on) did not support 3D acceleration, which prevents us from changing line widths, causing us to not be able to implement thicker silhouettes. A lot of time was spent on testing multiple machines with different virtual machine programs, with different Ubuntu builds.
