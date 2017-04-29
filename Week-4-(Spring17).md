@@ -1,9 +1,18 @@
 # Justin Bibler:
 ## Plans for Next Week:
+* Work on documentation.
+* Final code submission.
 
 ## Progress made this week:
+* Conducted survey.
+* Created poster.
+* New sillhouttes.
+* Adaptive warm cool.
+* Got everything working on Ubuntu 16.04.
+* Demoed to Cindy, recieved approval.
 
 ## Difficulties this week:
+* Ubuntu 14.04 has a bug not allowing it to run newer versions of OpenGL on VMs. Meaning it graphics cards would not work, resulting in very low fps and wrong renders when using accelerated graphics.
 
 # Matt Huang:
 ## Plans for next week:
