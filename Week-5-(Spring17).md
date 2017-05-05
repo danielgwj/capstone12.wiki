@@ -1,0 +1,28 @@
+# Justin Bibler:
+## Plans for Next Week:
+
+## Progress made this week:
+
+## Difficulties this week:
+
+
+# Matt Huang:
+## Plans for next week:
+
+## Progress made this week:
+
+## Problems Encountered:
+
+
+# Daniel Goh:
+## Plans for coming week:
+* TA meeting, and will determine what to do for the week based on the meeting.
+
+## Progress since last week:
+* Organized github repo for code freeze
+* Tested implementation on native Ubuntu, OpenRAVE runs around 50fps natively.
+* Met up with WIRED partner to hold wired interview
+* Wrote up WIRED review, verified by partner, and sent to Kirsten
+
+## Problems encountered this week:
+* No problems were encountered.
