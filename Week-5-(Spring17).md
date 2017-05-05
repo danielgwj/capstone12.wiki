@@ -19,10 +19,10 @@
 * TA meeting, and will determine what to do for the week based on the meeting.
 
 ## Progress since last week:
-* Organized github repo for code freeze
+* Organized github repo for code freeze.
 * Tested implementation on native Ubuntu, OpenRAVE runs around 50fps natively.
-* Met up with WIRED partner to hold wired interview
-* Wrote up WIRED review, verified by partner, and sent to Kirsten
+* Met up with WIRED partner to hold wired interview.
+* Wrote up WIRED review, verified by partner, and sent to Kirsten.
 
 ## Problems encountered this week:
 * No problems were encountered.
