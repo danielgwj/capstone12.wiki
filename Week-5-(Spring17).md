@@ -11,11 +11,15 @@
 
 # Matt Huang:
 ## Plans for next week:
+* Meet with TA.
 
 ## Progress made this week:
+* Met Wired Partner.
+* Wrote WIRED article.
+* Prepared github repo for code freeze.
 
 ## Problems Encountered:
-
+* None.
 
 # Daniel Goh:
 ## Plans for coming week:
