@@ -1,10 +1,13 @@
 # Justin Bibler:
 ## Plans for Next Week:
+* Depends on meeting next week.
 
 ## Progress made this week:
+* Met WIRED partner.
+* Finished WIRED assignment.
 
 ## Difficulties this week:
-
+* None.
 
 # Matt Huang:
 ## Plans for next week:
