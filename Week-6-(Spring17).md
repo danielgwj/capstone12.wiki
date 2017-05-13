@@ -22,7 +22,10 @@
 
 # Daniel Goh:
 ## Plans for coming week:
+* Complete progress report (paper and video).
 
 ## Progress since last week:
+* Started progress report write up.
 
 ## Problems encountered this week:
+* None.
