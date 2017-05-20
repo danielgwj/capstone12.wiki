@@ -1,9 +1,13 @@
 # Justin Bibler:
 ## Plans for Next Week:
+* Start on new reports.
 
 ## Progress made this week:
+* Went to expo.
+* Finished progress report, and video.
 
 ## Difficulties this week:
+* None.
 
 # Matt Huang:
 ## Plans for next week:
