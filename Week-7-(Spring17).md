@@ -18,7 +18,12 @@
 
 # Daniel Goh:
 ## Plans for coming week:
+* Go to class.
 
 ## Progress since last week:
+* Completed progress report.
+* Filmed and put together midterm progress report presentation video.
+* Attended Expo.
 
 ## Problems encountered this week:
+* None.
