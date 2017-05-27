@@ -1,7 +1,39 @@
 ## Reflections
 
 # Justin Bibler:
+If you were to redo the project from Fall term, what would you tell yourself?
 
+I would tell myself to research more into Openrave before trying to install it. The installation process took us significantly longer the it should have. I would also tell myself to look into coin3d a bit more, as that was the main way we interacted with the rendering.
+
+
+What's the biggest skill you've learned?
+
+I learned how to use an API that is old and outdated with minimal documentation. This is a skill that will be used in the future. As it is quite normal for code to be extremely undocumented, so the only way to learn it is by using it and finding small examples.
+
+
+What did you like about the project, and what did you not?
+
+I liked that it was about graphics, but I didn't like that it wasn't working with OpenGL. It was more working with coin3d, and coin3d had access to the OpenGL render.
+
+
+What did you learn form your teammates?
+
+I learned how to work with other people better. 
+
+
+If you were the client for this project, would you be satisfied with the work done?
+
+I would be satisfied with the work done.
+
+
+If your project were to be continued next year, what do you think needs to be worked on?
+
+Our client still has some ideas she wants to implement such as the best view algorithm. Also the function that selected the best warm cool color could be made more expansive. Which would cause it to default less to blue/white. If possible, it would be great to separate the warm cool code out from the coin3d's SoShadowGroup class.
+
+
+Expo experience:
+
+The expo was fun, our project wasn't that interesting so we didn't get many people who wanted to talk about it with us. However, Mike Bailey stopped by and asked us a bunch of questions and that was really nice.
 
 # Matt Huang:
 
