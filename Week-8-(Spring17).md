@@ -33,10 +33,13 @@ Our client still has some ideas she wants to implement such as the best view alg
 
 Expo experience:
 
-The expo was fun, our project wasn't that interesting so we didn't get many people who wanted to talk about it with us. However, Mike Bailey stopped by and asked us a bunch of questions and that was really nice.
-
+The expo was fun, our project wasn't that interesting so we didn't get many people who wanted to talk about it with us. However, Mike Bailey stopped by and asked us a bunch of questions and that was really nice. 
 # Matt Huang:
+If I were to redo something from fall term, I would put more time into researching the OpenRave environment. Additionally, I would've also liked to install the initial code base so that we could've gotten to work quicker during winter term.The project itself improved how I look at coding problems. Since our project was in such an outdated environment, we were constricted to a very small subset of solutions. Also, the solutions themselves were often strange or unorthodox. An example being our warm cool shaders and shadows which we had to implement in a single library file.
 
+I thought the project itself was pretty engaging. The overall requirements were simple and easy to understand, but the actual implementations were challenging. I do wish that the environment was better (more up to date) so that we could've implemented more features however. As for my teammates, they were good at bouncing ideas off of. Whenever I was stuck on something, I could always voice the issue and we could always work through it.
+
+Overall, I believe we did a good job on the project. We implemented all of the client's requirements and we kept a consistent work schedule. If this project were to be continued, additional object colors would likely be accounted for.
 
 # Daniel Goh:
 The project that was assigned to our group was fitting as Justin and Matt has suitable skillset for the project. I, on the other hand was assigned to take on a more "project manager" role in which I do minimal coding, but take responsibilities in other matters such as documentation, presentation editing etc. Through this role, I've learned a great deal of communication and writing skills, notably during the preparation of the survey in which I needed to go through the OSU Institutional Review Board review process, and keeping constant communication and updates for our client throughout the term. These are good skills to have as when I enter the workforce, chances are, I will be required to report frequently, hold meetings and present presentations to my employers or future clients.
